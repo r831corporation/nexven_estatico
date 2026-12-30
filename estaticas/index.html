@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Páginas estáticas - NEXVEN</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f8f3; color: #24301f; font-family: Arial, sans-serif; }
+    main { width: min(760px, calc(100% - 32px)); margin: 56px auto; }
+    header { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; }
+    .logo { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 13px; background: #b9ef45; color: #24301f; font-size: 27px; font-weight: 900; }
+    h1 { margin: 0 0 10px; font-size: clamp(32px, 6vw, 52px); }
+    p { color: #5f685a; line-height: 1.6; }
+    nav { display: grid; gap: 12px; margin-top: 28px; }
+    a { display: block; padding: 18px 20px; border: 1px solid #d8ddcf; border-radius: 14px; background: #fff; color: #24301f; font-weight: 700; text-decoration: none; }
+    a:hover { border-color: #95bd33; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><span class="logo" aria-hidden="true">N</span><strong>NEXVEN</strong></header>
+    <h1>Páginas estáticas</h1>
+    <p>Documentos independentes do aplicativo React. Cada link abre um arquivo HTML direto.</p>
+    <nav aria-label="Páginas estáticas">
+      <a href="./termos-de-uso.html">Termos gerais de uso</a>
+      <a href="./termos-de-uso-app.html">Termos de Serviço do app</a>
+      <a href="./exclusao-de-conta.html">Excluir conta e dados</a>
+      <a href="./politica-de-privacidade.html">Política de Privacidade</a>
+      <a href="./politica-privacidade-app.html">Política de Privacidade do app</a>
+    </nav>
+  </main>
+</body>
+</html>
